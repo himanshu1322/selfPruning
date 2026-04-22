@@ -7,32 +7,6 @@ learnable sigmoid gates and an L1 sparsity regulariser.
 
 ## Project Structure
 
-```
-self_pruning_net/
-├── main.py                    ← entry point, run this
-├── requirements.txt
-│
-├── models/
-│   ├── __init__.py
-│   ├── prunable_linear.py     ← Part 1: custom PrunableLinear layer
-│   └── network.py             ← SelfPruningNet + sparsity helpers
-│
-├── training/
-│   ├── __init__.py
-│   ├── trainer.py             ← train_one_epoch + evaluate
-│   └── experiment.py          ← full run for one lambda value
-│
-├── utils/
-│   ├── __init__.py
-│   ├── data_loader.py         ← CIFAR-10 DataLoaders
-│   └── plotting.py            ← gate histogram + training curves
-│
-└── outputs/                   ← auto-created on first run
-    ├── gate_distribution.png
-    ├── training_curves.png
-    └── results_summary.json
-```
-
 ---
 
 ## Quick Start
